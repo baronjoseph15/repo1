@@ -1,0 +1,32 @@
+mport json
+
+def mostrar_menu():
+    print("\n--- GESTOR DE TAREAS ---")
+    print("1. Agregar tarea")
+    print("2. Ver tareas")
+    print("3. Salir")
+
+def main():
+    tareas = []
+    while True:
+        mostrar_menu()
+        opcion = input("Elige una opción: ")
+        
+        if opcion == "1":
+            tarea = input("Escribe la nueva tarea: ")
+            tareas.append(tarea)
+            print(f"¡Tarea '{tarea}' guardada!")
+        elif opcion == "2":
+            print("\nTu lista de tareas:")
+            for i, t in enumerate(tareas, 1):
+                print(f"{i}. {t}")
+        elif opcion == "3":
+            print("Saliendo del programa...")
+            break
+        else:
+            print("Opción no válida.")
+
+if __name__ == "__main__":
+    main()
+
+Usa el código con precaución.
